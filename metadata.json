@@ -1,0 +1,8 @@
+
+{
+  "name": "ComponentID AI",
+  "description": "An intelligent agent designed to identify electronic components from markings, package types, and photos using Gemini 3 and Google Search grounding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
